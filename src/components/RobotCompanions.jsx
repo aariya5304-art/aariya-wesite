@@ -27,7 +27,6 @@ function RobotCompanions() {
 
     const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
     const pointerPreference = window.matchMedia('(hover: hover) and (pointer: fine)');
-    const canRoam = pointerPreference.matches && !motionPreference.matches && window.innerWidth > 1100;
     const now = performance.now();
     const viewport = { width: window.innerWidth, height: window.innerHeight };
     const createRobot = ({ id, name, side, verticalPosition }) => ({
